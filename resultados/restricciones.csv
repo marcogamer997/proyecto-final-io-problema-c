@@ -1,0 +1,17 @@
+Instancia,Escenario,Beneficio_optimo,Optimo_certificado,Aumento_vs_completo,Aumento_pct
+C1,Modelo completo,2562,True,0,0.0
+C1,Sin incompatibilidades,2567,True,5,0.2
+C1,Sin dependencias,2589,True,27,1.05
+C1,Sin dependencias ni incompat.,2592,True,30,1.17
+C1,Solo recurso inversion (+ logicas),3030,True,468,18.27
+C1,Solo recurso horas (+ logicas),3322,True,760,29.66
+C1,Solo recurso capacidad (+ logicas),3483,True,921,35.95
+C1,Sin recursos (solo logicas),5427,True,2865,111.83
+C2,Modelo completo,8986,True,0,0.0
+C2,Sin incompatibilidades,9007,True,21,0.23
+C2,Sin dependencias,9021,True,35,0.39
+C2,Sin dependencias ni incompat.,9050,True,64,0.71
+C2,Solo recurso inversion (+ logicas),10806,True,1820,20.25
+C2,Solo recurso horas (+ logicas),12290,True,3304,36.77
+C2,Solo recurso capacidad (+ logicas),12598,True,3612,40.2
+C2,Sin recursos (solo logicas),21459,True,12473,138.8

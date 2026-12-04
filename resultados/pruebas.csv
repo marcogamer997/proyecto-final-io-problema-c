@@ -1,0 +1,11 @@
+Instancia,Comparacion,Dif_media,Gana_b,Empata,Gana_a,p_MannWhitney,p_Wilcoxon_pareado
+C1,LS vs VNS,119.45,20,0,0,6.5e-08,8.82e-05
+C1,LS-MI vs VNS,27.9,20,0,0,6.48e-08,8.81e-05
+C1,VNS vs VNS-G,0.25,8,3,9,0.946,0.868
+C1,VNS vs VNS-L,3.05,11,1,8,0.0938,0.0506
+C1,LS-MI vs VNS-L,30.95,20,0,0,6.46e-08,8.75e-05
+C2,LS vs VNS,246.65,20,0,0,6.72e-08,8.84e-05
+C2,LS-MI vs VNS,102.35,20,0,0,6.71e-08,8.82e-05
+C2,VNS vs VNS-G,0.35,10,1,9,0.786,0.968
+C2,VNS vs VNS-L,14.4,18,0,2,1.08e-06,0.00015
+C2,LS-MI vs VNS-L,116.75,20,0,0,6.62e-08,8.81e-05

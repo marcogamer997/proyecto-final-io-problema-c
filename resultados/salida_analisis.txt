@@ -1,0 +1,76 @@
+1) Verificacion independiente (inst.verificar) de todas las soluciones guardadas
+   C1: optimo HiGHS factible; 100 soluciones heuristicas verificadas, infactibles o con valor erroneo: 0
+   C2: optimo HiGHS factible; 100 soluciones heuristicas verificadas, infactibles o con valor erroneo: 0
+
+2) Resumen de 20 ejecuciones por metodo (semillas 0..19); brecha respecto del optimo certificado
+Instancia         Metodo  Mejor  Promedio  Desv  Peor  Gap_medio_pct  Gap_mejor_pct  Veces_optimo  Tiempo_s  Barridos
+       C1 HiGHS (exacto)   2562   2562.00  0.00  2562          0.000          0.000             1     0.816       NaN
+       C1             LS   2496   2434.70 38.53  2357          4.969          2.576             0     0.002       7.0
+       C1          LS-MI   2538   2526.25  5.65  2516          1.395          0.937             0     0.408    1500.0
+       C1            VNS   2562   2554.15  5.53  2545          0.306          0.000             3     0.356    1500.0
+       C1          VNS-G   2562   2554.40  4.59  2545          0.297          0.000             1     0.391    1500.0
+       C1          VNS-L   2562   2557.20  3.32  2551          0.187          0.000             3     0.457    1500.0
+       C2 HiGHS (exacto)   8986   8986.00  0.00  8986          0.000          0.000             1    19.976       NaN
+       C2             LS   8863   8716.95 81.77  8579          2.994          1.369             0     0.064      36.0
+       C2          LS-MI   8901   8861.25 21.46  8827          1.388          0.946             0     5.347    3000.0
+       C2            VNS   8974   8963.60 10.33  8936          0.249          0.134             0     5.173    3000.0
+       C2          VNS-G   8976   8963.95  8.11  8950          0.245          0.111             0     5.473    3000.0
+       C2          VNS-L   8984   8978.00  4.19  8968          0.089          0.022             0     4.599    3000.0
+   C1: HiGHS optimo=True valor=2562 cota dual=2562.00 brecha MIP=0.0000
+   C2: HiGHS optimo=True valor=8986 cota dual=8986.00 brecha MIP=0.0000
+
+3) Pruebas bilaterales sobre el valor final (Mann-Whitney: muestras independientes;
+   Wilcoxon: pareado por semilla). Dif_media = media(b) - media(a); Gana_b = semillas donde b > a
+Instancia    Comparacion  Dif_media  Gana_b  Empata  Gana_a  p_MannWhitney  p_Wilcoxon_pareado
+       C1      LS vs VNS     119.45      20       0       0   6.500000e-08            0.000088
+       C1   LS-MI vs VNS      27.90      20       0       0   6.480000e-08            0.000088
+       C1   VNS vs VNS-G       0.25       8       3       9   9.460000e-01            0.868000
+       C1   VNS vs VNS-L       3.05      11       1       8   9.380000e-02            0.050600
+       C1 LS-MI vs VNS-L      30.95      20       0       0   6.460000e-08            0.000087
+       C2      LS vs VNS     246.65      20       0       0   6.720000e-08            0.000088
+       C2   LS-MI vs VNS     102.35      20       0       0   6.710000e-08            0.000088
+       C2   VNS vs VNS-G       0.35      10       1       9   7.860000e-01            0.968000
+       C2   VNS vs VNS-L      14.40      18       0       2   1.080000e-06            0.000150
+       C2 LS-MI vs VNS-L     116.75      20       0       0   6.620000e-08            0.000088
+
+4) Control de esfuerzo: valor de VNS-L truncado al tiempo medio de VNS en cada instancia
+   C1: tiempo medio VNS 0.356s | VNS prom 2554.15 | VNS-L truncado prom 2556.80 (brecha 0.203%) | Wilcoxon p = 1.03e-01
+   C2: tiempo medio VNS 5.173s | VNS prom 8963.60 | VNS-L truncado prom 8978.00 (brecha 0.089%) | Wilcoxon p = 1.50e-04
+
+5) Mejor cartera de cada metodo: beneficio, consumo y holgura por recurso (B = disponibilidad)
+   C1: B = [1290, 946, 620] (Inversion, Horas, Capacidad)
+   C2: B = [4116, 3298, 2534] (Inversion, Horas, Capacidad)
+Instancia         Metodo Semilla  Beneficio  N_proyectos  Factible  Viol_dep  Viol_inc  Dep_activas  Coinciden_con_optimo  Uso_Inversion  Holgura_Inversion  Uso_Horas  Holgura_Horas  Uso_Capacidad  Holgura_Capacidad
+       C1 HiGHS (exacto)       -       2562           21      True         0         0            0                    21           1289                  1        946              0            620                  0
+       C1             LS       9       2496           22      True         0         0            3                    12           1288                  2        940              6            620                  0
+       C1          LS-MI       5       2538           23      True         0         0            4                    14           1288                  2        938              8            620                  0
+       C1            VNS       2       2562           21      True         0         0            0                    21           1289                  1        946              0            620                  0
+       C1          VNS-G      18       2562           21      True         0         0            0                    21           1289                  1        946              0            620                  0
+       C1          VNS-L       4       2562           21      True         0         0            0                    21           1289                  1        946              0            620                  0
+       C2 HiGHS (exacto)       -       8986           78      True         0         0            3                    78           4114                  2       3298              0           2532                  2
+       C2             LS       6       8863           77      True         0         0            6                    60           4115                  1       3298              0           2533                  1
+       C2          LS-MI       1       8901           75      True         0         0            4                    62           4115                  1       3296              2           2534                  0
+       C2            VNS       2       8974           76      True         0         0            2                    68           4116                  0       3298              0           2532                  2
+       C2          VNS-G      11       8976           76      True         0         0            2                    68           4115                  1       3294              4           2534                  0
+       C2          VNS-L      11       8984           77      True         0         0            2                    72           4116                  0       3298              0           2531                  3
+
+6) Influencia de las restricciones (se elimina una familia y se re-optimiza con HiGHS)
+Instancia                          Escenario  Beneficio_optimo  Optimo_certificado  Aumento_vs_completo  Aumento_pct
+       C1                    Modelo completo              2562                True                    0         0.00
+       C1             Sin incompatibilidades              2567                True                    5         0.20
+       C1                   Sin dependencias              2589                True                   27         1.05
+       C1      Sin dependencias ni incompat.              2592                True                   30         1.17
+       C1 Solo recurso inversion (+ logicas)              3030                True                  468        18.27
+       C1     Solo recurso horas (+ logicas)              3322                True                  760        29.66
+       C1 Solo recurso capacidad (+ logicas)              3483                True                  921        35.95
+       C1        Sin recursos (solo logicas)              5427                True                 2865       111.83
+       C2                    Modelo completo              8986                True                    0         0.00
+       C2             Sin incompatibilidades              9007                True                   21         0.23
+       C2                   Sin dependencias              9021                True                   35         0.39
+       C2      Sin dependencias ni incompat.              9050                True                   64         0.71
+       C2 Solo recurso inversion (+ logicas)             10806                True                 1820        20.25
+       C2     Solo recurso horas (+ logicas)             12290                True                 3304        36.77
+       C2 Solo recurso capacidad (+ logicas)             12598                True                 3612        40.20
+       C2        Sin recursos (solo logicas)             21459                True                12473       138.80
+   C1: precios sombra LP completo [0.932, 0.747, 0.855] | cota LP 2571.6 | lambda lagrangiano (usado por VNS-L) [1.0, 0.711, 0.831]
+   C2: precios sombra LP completo [1.024, 0.721, 0.716] | cota LP 8992.9 | lambda lagrangiano (usado por VNS-L) [0.998, 0.795, 0.737]

@@ -1,0 +1,6 @@
+C1 VNS  : caida media tras agitar   72.0 | vuelve a la misma cartera 45.9% | mejoras 44 de 2899 intentos | barridos por intento 2.6 | valor final medio 2554.2
+C1 VNS-G: caida media tras agitar   68.9 | vuelve a la misma cartera 46.9% | mejoras 37 de 3007 intentos | barridos por intento 2.5 | valor final medio 2554.8
+C1 VNS-L: caida media tras agitar   83.0 | vuelve a la misma cartera 36.1% | mejoras 32 de 2844 intentos | barridos por intento 2.6 | valor final medio 2556.8
+C2 VNS  : caida media tras agitar   81.8 | vuelve a la misma cartera 35.8% | mejoras 89 de 4742 intentos | barridos por intento 3.1 | valor final medio 8958.2
+C2 VNS-G: caida media tras agitar   76.5 | vuelve a la misma cartera 34.6% | mejoras 104 de 4867 intentos | barridos por intento 3.0 | valor final medio 8962.8
+C2 VNS-L: caida media tras agitar   68.0 | vuelve a la misma cartera 32.8% | mejoras 100 de 5539 intentos | barridos por intento 2.7 | valor final medio 8977.6

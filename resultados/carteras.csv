@@ -1,0 +1,13 @@
+Instancia,Metodo,Semilla,Beneficio,N_proyectos,Factible,Viol_dep,Viol_inc,Dep_activas,Coinciden_con_optimo,Uso_Inversion,Holgura_Inversion,Uso_Horas,Holgura_Horas,Uso_Capacidad,Holgura_Capacidad
+C1,HiGHS (exacto),-,2562,21,True,0,0,0,21,1289,1,946,0,620,0
+C1,LS,9,2496,22,True,0,0,3,12,1288,2,940,6,620,0
+C1,LS-MI,5,2538,23,True,0,0,4,14,1288,2,938,8,620,0
+C1,VNS,2,2562,21,True,0,0,0,21,1289,1,946,0,620,0
+C1,VNS-G,18,2562,21,True,0,0,0,21,1289,1,946,0,620,0
+C1,VNS-L,4,2562,21,True,0,0,0,21,1289,1,946,0,620,0
+C2,HiGHS (exacto),-,8986,78,True,0,0,3,78,4114,2,3298,0,2532,2
+C2,LS,6,8863,77,True,0,0,6,60,4115,1,3298,0,2533,1
+C2,LS-MI,1,8901,75,True,0,0,4,62,4115,1,3296,2,2534,0
+C2,VNS,2,8974,76,True,0,0,2,68,4116,0,3298,0,2532,2
+C2,VNS-G,11,8976,76,True,0,0,2,68,4115,1,3294,4,2534,0
+C2,VNS-L,11,8984,77,True,0,0,2,72,4116,0,3298,0,2531,3
